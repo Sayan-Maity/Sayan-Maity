@@ -38,8 +38,8 @@
 ## <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGpzcHBsY2NkOThvMTZsYXJoYms5OXg2Z211ZG9yYzFld2VqMGdnZSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/1fkd6ZyVpsVB4a3VsO/giphy.webp" width="34">&nbsp;**Projects**
 | Project | What it is | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| 🤖 **Ardane AI** *(in progress)* | `<1–2 line summary>` | `<Tech stack>` | [Source](<repo-url>) |
-| 🧾 **ReceitSnap** | `<1–2 line summary>` | `<Tech stack>` | [Live](<live-url>) · [Source](<repo-url>) |
+| 🤖 **Ardane AI** *(Building)* | `<1–2 line summary>` | `<Tech stack>` | [Live](https://ardane-ai.vercel.app/) · [Source](<repo-url>) |
+| 🧾 **ReceitSnap** | `<1–2 line summary>` | `<Tech stack>` | [Download](https://expo.dev/accounts/sayanmaitys-team/projects/receipt-snap/builds/51541c26-181c-45bc-9f8e-ecfb1e29cab6) · [Source](https://github.com/Sayan-Maity/receipt-snap) |
 | 🩺 **Dermify.AI** | AI platform harnessing image processing, Hugging Face models & Gemini LLM to detect skin conditions and personalize skincare | React, Chakra UI, Node.js, Express, MongoDB, Gemini, Hugging Face | [Source](https://github.com/Sayan-Maity/Derma-Prediction) |
 | ✨ **SheRise** | Women-centric job & hackathon recruiting platform with OpenAI GPT-3.5 personal assistant, mentorship chat & scholarships | React, Node.js, Express, MongoDB, OpenAI, Magic SDK, Stripe | [Live](https://sherise.vercel.app) · [Source](https://github.com/Sayan-Maity/SheRise) |
 | 🎬 **Watcho** | Movie & TV discovery app to browse by genre, search upcoming/classic releases, and inspect ratings & plots | Next.js, React, Tailwind CSS, TMDB API | [Source](https://github.com/Sayan-Maity/Watcho) |
