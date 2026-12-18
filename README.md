@@ -36,10 +36,14 @@
 * Ex - Teaching Assistant at **Desi QnA**. 
 
 ## <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGpzcHBsY2NkOThvMTZsYXJoYms5OXg2Z211ZG9yYzFld2VqMGdnZSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/1fkd6ZyVpsVB4a3VsO/giphy.webp" width="34">&nbsp;**Projects**
-* [Dermify.AI](https://github.com/Sayan-Maity/Derma-Prediction) - An AI powered platform harnessing the power of ML and Google's Gemini LLM to detect Skin Disease.
-* [SheRise](https://github.com/Sayan-Maity/SheRise) - A women centric job recruiting platform with OpenAI's GPT 3.5 LLM personal assiatance to individuals.
-* [Watcho](https://github.com/Sayan-Maity/Watcho) - A platform which provides all the information of the upcoming and old movies according to users need.
-* [Sleep Well](https://github.com/Sayan-Maity/Sleep-Well) - A web app playing relaxing BGM sounds to help users sleep well.
+| Project | What it is | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| 🤖 **Ardane AI** *(in progress)* | `<1–2 line summary>` | `<Tech stack>` | [Source](<repo-url>) |
+| 🧾 **ReceitSnap** | `<1–2 line summary>` | `<Tech stack>` | [Live](<live-url>) · [Source](<repo-url>) |
+| 🩺 **Dermify.AI** | AI platform harnessing image processing, Hugging Face models & Gemini LLM to detect skin conditions and personalize skincare | React, Chakra UI, Node.js, Express, MongoDB, Gemini, Hugging Face | [Source](https://github.com/Sayan-Maity/Derma-Prediction) |
+| ✨ **SheRise** | Women-centric job & hackathon recruiting platform with OpenAI GPT-3.5 personal assistant, mentorship chat & scholarships | React, Node.js, Express, MongoDB, OpenAI, Magic SDK, Stripe | [Live](https://sherise.vercel.app) · [Source](https://github.com/Sayan-Maity/SheRise) |
+| 🎬 **Watcho** | Movie & TV discovery app to browse by genre, search upcoming/classic releases, and inspect ratings & plots | Next.js, React, Tailwind CSS, TMDB API | [Source](https://github.com/Sayan-Maity/Watcho) |
+| 🌙 **Sleep Well** | Web app playing relaxing background music and ambient sounds to help users wind down and sleep | `<Tech stack>` | [Source](https://github.com/Sayan-Maity/Sleep-Well) |
 
 ## <img src="https://media4.giphy.com/media/xuZFZEn1xApFPUuN83/giphy.webp?cid=790b7611k5m4lhuknhi5w8jdchimw7aka3kgnlyd8bg40u0o&ep=v1_stickers_search&rid=giphy.webp&ct=s" width="34">&nbsp;**Achievements**
 * [Certificate](https://drive.google.com/file/d/1h5U7AGL2P3hVvZrTnNn_MtjAPoCsGqXy/view) - Won the **Best-AI hack** title in the Diversion hackathon organized by @ACM-IEM (600+ participants).
